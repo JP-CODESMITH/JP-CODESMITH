@@ -27,4 +27,4 @@ Prisma · Docker · Flutter · React Native
 ## Contact
 
 Open to junior roles and freelance work.
-[Email](mailto:CONFIRM_EMAIL) · [WhatsApp](https://wa.me/CONFIRM_NUMBER)
+[Email](mailto:johnpaulogirima156@gmail.com) · [WhatsApp](https://wa.me/2349021445450)
